@@ -2,8 +2,10 @@
 
 <main>
     <!-- Hero-sektion -->
+
+    <?php
     // Hämtar uppladdad header-bild från Anpassa, eller använder hero.gif som reservbild.
-    <?php $hero_img = get_header_image() ? get_header_image() : get_template_directory_uri() . '/images/hero.gif'; ?>
+    $hero_img = get_header_image() ? get_header_image() : get_template_directory_uri() . '/images/hero.gif'; ?>
 
     <section class="hero">
         <img src="<?php echo esc_url($hero_img); ?>" alt="Bryggeri1 Kafferosteri" class="hero__bg">
@@ -47,5 +49,7 @@
     </section>
 </main>
 
+
+<?php
 // Hämtar sidfot
-<?php get_footer(); ?>
+get_footer(); ?>
