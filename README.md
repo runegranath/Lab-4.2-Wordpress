@@ -47,3 +47,7 @@ bryggeri1/
 ├── single.php
 └── style.css
 ```
+
+## Författare
+
+Utvecklat av rugr2500 – Mittuniversitetet, 2026.
