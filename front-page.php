@@ -2,15 +2,22 @@
 
 <main>
     <!-- Hero-sektion -->
+    // Hämtar uppladdad header-bild från Anpassa, eller använder hero.gif som reservbild.
     <?php $hero_img = get_header_image() ? get_header_image() : get_template_directory_uri() . '/images/hero.gif'; ?>
 
     <section class="hero">
         <img src="<?php echo esc_url($hero_img); ?>" alt="Bryggeri1 Kafferosteri" class="hero__bg">
         <div class="container hero__content">
-            <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
+            <?php
+            // WordPress-loopen: hämtar och skriver ut startsidans titel och innehåll.
+            if (have_posts()) :
+                while (have_posts()) :
+                    the_post();
+            ?>
                     <h1><?php the_title(); ?></h1>
                     <?php the_content(); ?>
-            <?php endwhile;
+            <?php
+                endwhile;
             endif; ?>
         </div>
     </section>
@@ -40,4 +47,5 @@
     </section>
 </main>
 
+// Hämtar sidfot
 <?php get_footer(); ?>

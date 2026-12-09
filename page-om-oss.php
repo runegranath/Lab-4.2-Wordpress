@@ -3,6 +3,7 @@
 <main>
     <section class="section">
         <div class="container">
+            <!-- Företagspresentation -->
             <h1>Om Bryggeri1</h1>
             <p class="about-intro">
                 Bryggeri1 grundades i Sundsvall med en enkel idé: att rosta kaffe med karaktär utan krångel. I vårt
@@ -10,6 +11,7 @@
                 vill ta en lugn kopp i dämpad miljö.
             </p>
 
+            <!-- Teamsektion med medarbetare -->
             <h2>Vårt team</h2>
             <div class="grid team-grid">
                 <article class="card">
@@ -32,6 +34,7 @@
                 </article>
             </div>
 
+            <!-- Kontaktformulär -->
             <h2>Kontakta oss</h2>
             <div class="wpforms-container wpforms-container-full">
                 <form class="wpforms-form" method="post" action="#kontakt-bekraftelse" id="kontakt-bekraftelse">
@@ -53,7 +56,10 @@
                         <button type="submit" name="skicka_kontakt" class="wpforms-submit">Skicka meddelande</button>
                     </div>
                 </form>
-                <?php if (isset($_POST['skicka_kontakt'])) : ?>
+                <?php
+                // Kontrollerar om formuläret har skickats och visar bekräftelsetext.
+                if (isset($_POST['skicka_kontakt'])) :
+                ?>
                     <p class="wpforms-confirmation-container-full">Tack för ditt meddelande! Vi återkommer till dig inom kort.</p>
                 <?php endif; ?>
             </div>

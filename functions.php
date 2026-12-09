@@ -41,4 +41,6 @@ function bryggeri1_widgets_init()
         'after_title'   => '</h3>',
     ));
 }
+
+// Aktivera widget-området i sidfoten
 add_action('widgets_init', 'bryggeri1_widgets_init');
