@@ -27,3 +27,18 @@ add_theme_support("post-thumbnails");
 
 // Aktivera titelsupport
 add_theme_support('title-tag');
+
+// Registrerar en widget-area i sidfoten.
+function bryggeri1_widgets_init()
+{
+    register_sidebar(array(
+        'name'          => 'Sidfot Widget',
+        'id'            => 'footer-widget-1',
+        'description'   => 'Widget-område i sidfoten för t.ex. öppettider.',
+        'before_widget' => '<div class="footer-widget">',
+        'after_widget'  => '</div>',
+        'before_title'  => '<h3>',
+        'after_title'   => '</h3>',
+    ));
+}
+add_action('widgets_init', 'bryggeri1_widgets_init');
