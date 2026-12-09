@@ -1,0 +1,454 @@
+/* Theme Name: Bryggeri1 
+   Author:     Rune Granath
+*/
+
+:root {
+  --bg: #141210;
+  --surface: #1f1c19;
+  --border: #332e29;
+  --text: #f2ede7;
+  --muted: #a89f96;
+  --accent: #c87d4b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header & Meny */
+.site-header .current-menu-item > a,
+.site-header .current_page_item > a {
+  color: var(--accent, #d97736);
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent, #d97736);
+  padding-bottom: 0.25rem;
+}
+
+.site-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.logo img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  transform: scale(1.45);
+  image-rendering: pixelated;
+}
+
+.logo em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+#main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+#main-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#main-nav a:hover {
+  color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.35);
+  image-rendering: pixelated;
+  z-index: 0;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero__content h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero__content p {
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.hero__content .wp-block-buttons {
+  justify-content: center;
+}
+
+.btn,
+.hero__content .wp-block-button .wp-block-button__link {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #141210;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover,
+.hero__content .wp-block-button .wp-block-button__link:hover {
+  opacity: 0.9;
+}
+
+/* Sektioner & Kort */
+.section {
+  padding: 3.5rem 0;
+}
+
+.section h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card h3 a {
+  color: var(--text) !important;
+}
+
+.card h3 a:hover {
+  color: var(--accent) !important;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card h3 a {
+  color: var(--text);
+}
+
+.card h3 a:hover {
+  color: var(--accent);
+}
+
+.card p {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.price {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  margin-top: 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Bilder i kort */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.date {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+/* Kontaktformulär */
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 550px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 1px solid var(--accent);
+  border-color: var(--accent);
+}
+
+/* Om oss & Kontaktformulär (WPForms) */
+.about-intro {
+  color: var(--muted);
+  max-width: 700px;
+  margin-top: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.team-grid {
+  margin-bottom: 3.5rem;
+}
+
+div.wpforms-container-full {
+  max-width: 550px;
+  margin: 1.25rem auto 0 0 !important;
+  --wpforms-field-background-color: var(--bg);
+  --wpforms-field-border-color: var(--border);
+  --wpforms-field-text-color: var(--text);
+  --wpforms-label-color: var(--text);
+  --wpforms-label-sublabel-color: var(--muted);
+  --wpforms-button-background-color: var(--accent);
+  --wpforms-button-text-color: #141210;
+}
+
+div.wpforms-container-full .wpforms-form .wpforms-field-label {
+  color: var(--text) !important;
+}
+
+div.wpforms-container-full .wpforms-form .wpforms-field-sublabel {
+  color: var(--muted) !important;
+}
+
+div.wpforms-container-full .wpforms-form input[type="text"],
+div.wpforms-container-full .wpforms-form input[type="email"],
+div.wpforms-container-full .wpforms-form textarea {
+  background-color: var(--bg) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 4px !important;
+  color: var(--text) !important;
+}
+
+div.wpforms-container-full .wpforms-form button[type="submit"],
+div.wpforms-container-full .wpforms-form .wpforms-submit {
+  background-color: var(--accent) !important;
+  color: #141210 !important;
+  font-weight: 700 !important;
+  border: none !important;
+  border-radius: 4px !important;
+}
+
+.section h1 {
+  font-size: 2.1rem;
+  margin-bottom: 1.25rem;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.grid.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 700px) {
+  .grid.grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+}
+
+.narrow-content {
+  max-width: 720px;
+}
+
+.stack {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.single-thumb {
+  margin-top: 1.5rem;
+}
+
+.single-thumb img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.entry-content p {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.back-link {
+  margin-top: 2.5rem;
+}
+
+.wpforms-container {
+  max-width: 550px;
+  margin-top: 1.5rem;
+}
+
+.wpforms-field {
+  margin-bottom: 1.25rem;
+}
+
+.wpforms-field-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.wpforms-required-label {
+  color: var(--accent);
+}
+
+.wpforms-form input[type="text"],
+.wpforms-form input[type="email"],
+.wpforms-form textarea {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--surface);
+  border: 1px solid #332e29;
+  border-radius: 6px;
+  color: var(--text);
+  font: inherit;
+}
+
+.wpforms-form input:focus,
+.wpforms-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.wpforms-submit {
+  background-color: var(--accent);
+  color: #141210;
+  border: none;
+  padding: 0.8rem 1.75rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wpforms-confirmation-container-full {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--surface);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  border-radius: 6px;
+}
