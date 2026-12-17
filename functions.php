@@ -63,3 +63,14 @@ function register_produkt_cpt()
     register_post_type('produkt', $args);
 }
 add_action('init', 'register_produkt_cpt');
+
+// Registrerar en sidofält-widgetarea för sidor som använder tvåkolumnsmallen.
+register_sidebar(array(
+    'name'          => 'Sidofält (Två kolumner)',
+    'id'            => 'primary-sidebar',
+    'description'   => 'Visas i högerkolumnen på sidor som använder tvåkolumnsmallen.',
+    'before_widget' => '<div class="widget">',
+    'after_widget'  => '</div>',
+    'before_title'  => '<h3>',
+    'after_title'   => '</h3>',
+));
