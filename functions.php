@@ -44,3 +44,22 @@ function bryggeri1_widgets_init()
 
 // Aktivera widget-området i sidfoten
 add_action('widgets_init', 'bryggeri1_widgets_init');
+
+// Registrerar en Custom Post Type (CPT) för att hantera produkter i WordPress.
+function register_produkt_cpt()
+{
+    $args = array(
+        'labels' => array(
+            'name'          => 'Produkter',
+            'singular_name' => 'Produkt',
+            'add_new_item'  => 'Lägg till ny produkt',
+            'edit_item'     => 'Redigera produkt',
+        ),
+        'public'       => true,
+        'has_archive'  => true,
+        'menu_icon'    => 'dashicons-cart',
+        'supports'     => array('title', 'editor', 'thumbnail', 'excerpt'), // Titel, beskrivning, produktbild och kort beskrivning
+    );
+    register_post_type('produkt', $args);
+}
+add_action('init', 'register_produkt_cpt');
